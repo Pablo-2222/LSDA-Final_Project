@@ -1,0 +1,25 @@
+[project]
+name = "lsda-final-project"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Pablo-2222", email = "167440827+Pablo-2222@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pyspark>=4.3.0",
+    "scikit-learn>=1.9.1",
+]
+
+[project.scripts]
+lsda-final-project = "lsda_final_project:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
